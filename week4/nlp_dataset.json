@@ -1,0 +1,77 @@
+[
+  {
+    "title": "What is Tokenization",
+    "content": "Tokenization is the process of breaking down text into smaller units such as words, subwords, or characters. It is a fundamental step in natural language processing pipelines.",
+    "category": "concept"
+  },
+  {
+    "title": "Why Tokenization Matters",
+    "content": "Tokenization enables machines to process text by converting raw sentences into structured units. It directly impacts model performance, especially in tasks like classification and translation.",
+    "category": "concept"
+  },
+  {
+    "title": "Types of Tokenization",
+    "content": "There are several tokenization methods including word-level, subword-level, and character-level tokenization. Subword techniques like Byte Pair Encoding help handle rare words.",
+    "category": "concept"
+  },
+  {
+    "title": "Stemming vs Lemmatization",
+    "content": "Stemming reduces words to their root form by cutting suffixes, while lemmatization uses linguistic rules to return the base or dictionary form of a word.",
+    "category": "concept"
+  },
+  {
+    "title": "Stop Words in NLP",
+    "content": "Stop words are commonly used words such as 'the', 'is', and 'and' that are often removed during preprocessing to reduce noise in textual data.",
+    "category": "concept"
+  },
+  {
+    "title": "TF-IDF Explanation",
+    "content": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It measures how important a word is in a document relative to a collection of documents.",
+    "category": "technique"
+  },
+  {
+    "title": "Word Embeddings Overview",
+    "content": "Word embeddings are vector representations of words that capture semantic meaning. Similar words are located close to each other in vector space.",
+    "category": "technique"
+  },
+  {
+    "title": "Sentence Embeddings",
+    "content": "Sentence embeddings represent entire sentences as dense vectors, enabling semantic similarity comparison between different texts.",
+    "category": "technique"
+  },
+  {
+    "title": "Named Entity Recognition",
+    "content": "Named Entity Recognition identifies entities such as people, organizations, and locations within text and classifies them into predefined categories.",
+    "category": "task"
+  },
+  {
+    "title": "Text Classification",
+    "content": "Text classification is the task of assigning predefined labels to text data, such as sentiment analysis or topic categorization.",
+    "category": "task"
+  },
+  {
+    "title": "Sentiment Analysis",
+    "content": "Sentiment analysis determines whether a piece of text expresses positive, negative, or neutral emotion.",
+    "category": "task"
+  },
+  {
+    "title": "Transformer Models",
+    "content": "Transformer models use attention mechanisms to process text efficiently and are the foundation of modern NLP systems like BERT and GPT.",
+    "category": "model"
+  },
+  {
+    "title": "Attention Mechanism",
+    "content": "Attention allows models to focus on relevant parts of a sentence when processing language, improving understanding of context.",
+    "category": "model"
+  },
+  {
+    "title": "Example Rule - Spam Detection",
+    "content": "A simple rule-based system may classify a message as spam if it contains words like 'win', 'free', or 'urgent' combined with suspicious links.",
+    "category": "rule"
+  },
+  {
+    "title": "Example Rule - Toxic Language",
+    "content": "A rule can flag toxic content by detecting offensive keywords or repeated aggressive expressions in user-generated text.",
+    "category": "rule"
+  }
+]
